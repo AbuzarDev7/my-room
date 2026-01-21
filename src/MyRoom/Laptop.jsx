@@ -51,7 +51,7 @@ const Laptop = ({ nodes, texture }) => {
 
           <div>
             <iframe
-              src="http://127.0.0.1:5500/index.html"
+              src="https://portoflio-lemon.vercel.app/"
               className="w-[1400px] h-[810px]"
               title="portfolio"
             />
